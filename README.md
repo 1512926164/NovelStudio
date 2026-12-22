@@ -18,7 +18,7 @@
 
 ## 下载
 
-到本仓库的 **Releases** 页面下载 `精校书屋_v1.0.zip`，解压后运行 `精校书屋.exe` 即可（无需安装）。
+到本仓库的 **Releases** 页面下载 `NovelStudio_v1.0.zip`，解压后运行 `精校书屋.exe` 即可（无需安装）。
 
 - 发布页：<https://github.com/1512926164/NovelStudio/releases>
 
