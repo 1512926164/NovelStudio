@@ -1,0 +1,57 @@
+精校书屋 v1.0 · 第三方组件许可说明
+============================================================
+
+精校书屋采用的开源组件与许可说明
+================================================================
+
+本软件为本地离线运行的纯绿色 Electron 应用。以下为本软件使用的主要开源组件及其许可信息（版权归各项目贡献者所有）：
+
+1. Electron 45（MIT License）
+   版权：Copyright (c) Electron contributors / Copyright (c) 2013-2020 GitHub Inc.
+   许可全文见同目录的 Electron-LICENSE.txt。
+
+2. Chromium / V8 / Node.js 及其内置第三方组件
+   Chromium 使用 BSD 风格等开源许可；完整许可文本见软件根目录的 LICENSES.chromium.html。
+   随 Electron 运行时一起分发，未作修改（除裁剪未使用的语言包文件）。
+
+3. React / React DOM 18（MIT License）
+   Copyright (c) Meta Platforms, Inc. and affiliates.
+
+4. Fluent UI React v9（@fluentui/react-components、@fluentui/react-icons，MIT License）
+   Copyright (c) Microsoft Corporation.
+
+5. ProseMirror 系列（prosemirror-state/view/model/markdown/commands/keymap/history/inputrules/transform，MIT License）
+   Copyright (c) Marijn Haverbeke and contributors.
+
+6. CodeMirror 6 系列（codemirror、@codemirror/lang-markdown、@codemirror/view、@codemirror/state、@codemirror/commands、@codemirror/language，MIT License）
+   Copyright (c) Marijn Haverbeke and contributors.
+
+7. markdown-it（MIT License，ProseMirror Markdown 依赖）
+   Copyright (c) Vitaly Puzrin, Alex Kocharin.
+
+8. JSZip（MIT License / GPLv3 双许可，本项目按 MIT 使用）
+   Copyright (c) 2009-2016 Stuart Knightley, David Duponchel, Franz Buchinger, António Afonso.
+
+9. fast-xml-parser（MIT License）
+   Copyright (c) Amit Kumar Gupta.
+
+10. docx（MIT License）
+    Copyright (c) Dolan Murvihill / docx contributors.
+
+11. iconv-lite（MIT License）
+    Copyright (c) 2011 Alexander Shtuchkin.
+
+12. chardet（MIT License）
+    Copyright (c) 2018 Dmitry Shirokov.
+
+13. word-extractor（MIT License）
+    Copyright (c) Stuart Watt.
+    依赖：saxes（ISC License）、yauzl（MIT License）。
+
+14. Vite / esbuild / TypeScript / tsx（构建期工具，MIT / Apache-2.0 等许可；不随软件运行时执行）
+
+说明：
+- 本软件没有修改上述开源组件的源代码；Electron、Chromium、React 等以二进制/打包形式随软件分发。
+- 本软件不包含任何会联网上传用户数据的组件；用户的小说文本、设置、缓存与备份均只保存在本机（软件目录与用户选择的小说文件夹内）。
+- 如对许可或再分发有疑问，请保留本文件、Electron-LICENSE.txt 与 LICENSES.chromium.html，并参考各项目官方仓库的完整许可文本。
+
